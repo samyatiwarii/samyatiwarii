@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Samya Tiwari 👋
 
-<!--
-**samyatiwarii/samyatiwarii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student focused on building practical tech.
+Currently exploring AI, web development, and software development.
 
-Here are some ideas to get you started:
+I like turning ideas into real, usable projects and improving with each build.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 What I'm Working On
+
+* 🌱 Learning: Data Structures & Algorithms, AI basics, Web development
+* 🛠 Building: small real-world projects
+* 🎯 Goal: become consistent and improve problem solving
+
+---
+
+## 💻 Projects
+
+* 🚗 **muj-cabshare** – a cab sharing app for students
+
+*(More coming soon...)*
+
+---
+
+## 🧠 Skills
+
+* **Languages:** C, Python, JavaScript
+* **Web:** HTML, CSS
+* **Tools:** Git, VS Code
+
+---
+
+## 📫 Contact
+
+* Email: samyatiwari54321@gmail.com
